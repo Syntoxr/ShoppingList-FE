@@ -4,6 +4,7 @@ import { Store } from '@ngrx/store';
 import { AuthService } from './auth.service';
 
 @Component({
+  standalone: false,
   selector: 'app-auth',
   templateUrl: './auth.component.html',
 })

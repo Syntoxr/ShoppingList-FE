@@ -1,18 +1,14 @@
 import { HttpClient } from '@angular/common/http';
 import {
-  TRANSLOCO_LOADER,
   Translation,
   TranslocoLoader,
-  TRANSLOCO_CONFIG,
+  provideTransloco,
   translocoConfig,
   TranslocoModule,
-} from '@ngneat/transloco';
+} from '@jsverse/transloco';
 import { Injectable, NgModule } from '@angular/core';
 import { environment } from '../environments/environment';
-import {
-  TranslocoPersistLangModule,
-  TRANSLOCO_PERSIST_LANG_STORAGE,
-} from '@ngneat/transloco-persist-lang';
+import { provideTranslocoPersistLang } from '@jsverse/transloco-persist-lang';
 
 @Injectable({ providedIn: 'root' })
 export class TranslocoHttpLoader implements TranslocoLoader {
@@ -24,19 +20,10 @@ export class TranslocoHttpLoader implements TranslocoLoader {
 }
 
 @NgModule({
-  imports: [
-    TranslocoPersistLangModule.forRoot({
-      storage: {
-        provide: TRANSLOCO_PERSIST_LANG_STORAGE,
-        useValue: localStorage,
-      },
-    }),
-  ],
   exports: [TranslocoModule],
   providers: [
-    {
-      provide: TRANSLOCO_CONFIG,
-      useValue: translocoConfig({
+    ...provideTransloco({
+      config: translocoConfig({
         availableLangs: [
           { id: 'en', label: 'English' },
           { id: 'de', label: 'Deutsch' },
@@ -51,8 +38,13 @@ export class TranslocoHttpLoader implements TranslocoLoader {
         reRenderOnLangChange: true,
         prodMode: environment.production,
       }),
-    },
-    { provide: TRANSLOCO_LOADER, useClass: TranslocoHttpLoader },
+      loader: TranslocoHttpLoader,
+    }),
+    provideTranslocoPersistLang({
+      storage: {
+        useValue: localStorage,
+      },
+    }),
   ],
 })
 export class TranslocoRootModule {}

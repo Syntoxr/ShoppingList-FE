@@ -1,5 +1,5 @@
 import { Injectable } from '@angular/core';
-import { TranslocoService } from '@ngneat/transloco';
+import { TranslocoService } from '@jsverse/transloco';
 import { NzNotificationService } from 'ng-zorro-antd/notification';
 import { Socket } from 'ngx-socket-io';
 
@@ -15,7 +15,6 @@ export class SocketService {
   ) {}
 
   connect(token: string): Promise<void> {
-    this.socket.ioSocket.url = '';
     this.socket.ioSocket.io.opts.extraHeaders = {
       authorization: `Bearer ${token}`,
     };

@@ -19,7 +19,6 @@ import { NzDividerModule } from 'ng-zorro-antd/divider';
 import { NzEmptyModule } from 'ng-zorro-antd/empty';
 import { NzSkeletonModule } from 'ng-zorro-antd/skeleton';
 import { NzModalModule } from 'ng-zorro-antd/modal';
-import { NzNotificationModule } from 'ng-zorro-antd/notification';
 
 import { ShoppingListComponent } from './shopping-list.component';
 import { AddItemComponent } from './add-item/add-item.component';
@@ -30,7 +29,7 @@ import { StoreModule } from '@ngrx/store';
 import { shoppingListReducer } from './store/shopping-list.reducer';
 import { EffectsModule } from '@ngrx/effects';
 import { ShoppingListEffects } from './store/shopping-list.effects';
-import { TranslocoModule } from '@ngneat/transloco';
+import { TranslocoModule } from '@jsverse/transloco';
 
 @NgModule({
   declarations: [ShoppingListComponent, AddItemComponent, EditItemComponent],
@@ -53,7 +52,6 @@ import { TranslocoModule } from '@ngneat/transloco';
     NzEmptyModule,
     NzSkeletonModule,
     NzModalModule,
-    NzNotificationModule,
     TranslocoModule,
     StoreModule.forFeature('shoppingList', shoppingListReducer),
     EffectsModule.forFeature([ShoppingListEffects]),

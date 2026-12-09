@@ -1,7 +1,8 @@
 import { Component, OnInit } from '@angular/core';
-import { AvailableLangs, TranslocoService } from '@ngneat/transloco';
+import { AvailableLangs, TranslocoService } from '@jsverse/transloco';
 
 @Component({
+  standalone: false,
   selector: 'app-general',
   templateUrl: './general.component.html',
   styleUrls: ['./general.component.less'],

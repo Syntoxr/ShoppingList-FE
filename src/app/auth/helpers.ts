@@ -1,6 +1,6 @@
 import { HttpErrorResponse } from '@angular/common/http';
 import { throwError } from 'rxjs';
-import jwt_decode from 'jwt-decode';
+import { jwtDecode } from 'jwt-decode';
 
 interface TokenPayload {
   iss: string; //issuer
@@ -30,7 +30,7 @@ export function validateToken(token: string) {
 
 function decodeToken(token: string) {
   try {
-    const decoded = jwt_decode(token);
+    const decoded = jwtDecode<TokenPayload>(token);
     if (!isTokenPayload(decoded)) {
       return null;
     }

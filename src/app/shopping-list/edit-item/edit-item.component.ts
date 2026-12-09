@@ -5,6 +5,7 @@ import { Item } from 'src/app/shared/types';
 import { deleteItem, updateItem } from '../store/shopping-list.actions';
 
 @Component({
+  standalone: false,
   selector: 'app-edit-item',
   templateUrl: './edit-item.component.html',
   styleUrls: ['./edit-item.component.less'],
