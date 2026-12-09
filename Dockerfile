@@ -1,7 +1,7 @@
 # Stage 1: Compile and Build angular codebase
 
 # Use official node image as the base image
-FROM node:16-alpine as build
+FROM node:26-alpine as build
 LABEL stage=builder
 
 # Set the working directory
