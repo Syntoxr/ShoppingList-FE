@@ -10,6 +10,7 @@ import { addItem, updateItem } from '../store/shopping-list.actions';
 import { selectAllItems } from '../store/shopping-list.selectors';
 
 @Component({
+  standalone: false,
   selector: 'app-add-item',
   templateUrl: './add-item.component.html',
   styleUrls: ['./add-item.component.less'],

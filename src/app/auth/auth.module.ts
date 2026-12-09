@@ -8,12 +8,11 @@ import { NzInputModule } from 'ng-zorro-antd/input';
 import { NzTypographyModule } from 'ng-zorro-antd/typography';
 import { NzButtonModule } from 'ng-zorro-antd/button';
 import { NzCheckboxModule } from 'ng-zorro-antd/checkbox';
-import { NzNotificationModule } from 'ng-zorro-antd/notification';
 
 import { environment } from 'src/environments/environment';
 import { AuthService } from './auth.service';
 import { AuthMockService } from './auth.mock.service';
-import { TranslocoModule } from '@ngneat/transloco';
+import { TranslocoModule } from '@jsverse/transloco';
 
 @NgModule({
   declarations: [AuthComponent],
@@ -26,7 +25,6 @@ import { TranslocoModule } from '@ngneat/transloco';
     NzTypographyModule,
     NzButtonModule,
     NzCheckboxModule,
-    NzNotificationModule,
     TranslocoModule,
   ],
   providers: [...generateMockProviders()],

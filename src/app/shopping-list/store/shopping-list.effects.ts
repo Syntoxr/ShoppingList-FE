@@ -1,5 +1,5 @@
 import { HttpErrorResponse } from '@angular/common/http';
-import { Injectable } from '@angular/core';
+import { inject, Injectable } from '@angular/core';
 import { Actions, createEffect, ofType } from '@ngrx/effects';
 import { NzNotificationService } from 'ng-zorro-antd/notification';
 import { catchError, from, map, of, switchMap, tap } from 'rxjs';
@@ -26,6 +26,10 @@ import {
 
 @Injectable()
 export class ShoppingListEffects {
+  private actions$ = inject(Actions);
+  private shoppingListService = inject(ShoppingListService);
+  private notification = inject(NzNotificationService);
+
   // #region CRUD operations
 
   //sends added item to backend
@@ -129,9 +133,4 @@ export class ShoppingListEffects {
     { dispatch: false }
   );
 
-  constructor(
-    private actions$: Actions,
-    private shoppingListService: ShoppingListService,
-    private notification: NzNotificationService
-  ) {}
 }
