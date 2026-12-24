@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "timestamp": 1796856966548,
+  "timestamp": 1798112634390,
   "index": "https://syntoxr.github.io/ShoppingList-FE/index.html",
   "assetGroups": [
     {
@@ -13,11 +13,10 @@
       "urls": [
         "https://syntoxr.github.io/ShoppingList-FE/favicon.ico",
         "https://syntoxr.github.io/ShoppingList-FE/index.html",
-        "https://syntoxr.github.io/ShoppingList-FE/main.39c8713a1949366d.js",
+        "https://syntoxr.github.io/ShoppingList-FE/main-LX6Z2WBM.js",
         "https://syntoxr.github.io/ShoppingList-FE/manifest.webmanifest",
-        "https://syntoxr.github.io/ShoppingList-FE/polyfills.b85c4d6aa8bf92e6.js",
-        "https://syntoxr.github.io/ShoppingList-FE/runtime.0ccc49ab337affba.js",
-        "https://syntoxr.github.io/ShoppingList-FE/styles.947af52b87df75e6.css"
+        "https://syntoxr.github.io/ShoppingList-FE/polyfills-JM43HSLT.js",
+        "https://syntoxr.github.io/ShoppingList-FE/styles-B3MPDC2C.css"
       ],
       "patterns": []
     },
@@ -32,7 +31,6 @@
         "https://syntoxr.github.io/ShoppingList-FE/assets/animal/panda.js",
         "https://syntoxr.github.io/ShoppingList-FE/assets/animal/panda.svg",
         "https://syntoxr.github.io/ShoppingList-FE/assets/favicon.png",
-        "https://syntoxr.github.io/ShoppingList-FE/assets/fill/.gitkeep",
         "https://syntoxr.github.io/ShoppingList-FE/assets/fill/account-book.js",
         "https://syntoxr.github.io/ShoppingList-FE/assets/fill/account-book.svg",
         "https://syntoxr.github.io/ShoppingList-FE/assets/fill/alert.js",
@@ -545,7 +543,6 @@
         "https://syntoxr.github.io/ShoppingList-FE/assets/icons/icon-512x512.png",
         "https://syntoxr.github.io/ShoppingList-FE/assets/icons/icon-72x72.png",
         "https://syntoxr.github.io/ShoppingList-FE/assets/icons/icon-96x96.png",
-        "https://syntoxr.github.io/ShoppingList-FE/assets/outline/.gitkeep",
         "https://syntoxr.github.io/ShoppingList-FE/assets/outline/account-book.js",
         "https://syntoxr.github.io/ShoppingList-FE/assets/outline/account-book.svg",
         "https://syntoxr.github.io/ShoppingList-FE/assets/outline/aim.js",
@@ -1440,7 +1437,6 @@
         "https://syntoxr.github.io/ShoppingList-FE/assets/outline/zoom-in.svg",
         "https://syntoxr.github.io/ShoppingList-FE/assets/outline/zoom-out.js",
         "https://syntoxr.github.io/ShoppingList-FE/assets/outline/zoom-out.svg",
-        "https://syntoxr.github.io/ShoppingList-FE/assets/twotone/.gitkeep",
         "https://syntoxr.github.io/ShoppingList-FE/assets/twotone/account-book.js",
         "https://syntoxr.github.io/ShoppingList-FE/assets/twotone/account-book.svg",
         "https://syntoxr.github.io/ShoppingList-FE/assets/twotone/alert.js",
@@ -1750,7 +1746,6 @@
     "https://syntoxr.github.io/ShoppingList-FE/assets/animal/panda.js": "fec2868bb3053dd2da45f96bbcb86d5116ed72b1",
     "https://syntoxr.github.io/ShoppingList-FE/assets/animal/panda.svg": "bebd302cdc601e0ead3a6d2710acf8753f3d83b1",
     "https://syntoxr.github.io/ShoppingList-FE/assets/favicon.png": "9c0fd47576bd7950813ff1a3f82a3aeed81e009a",
-    "https://syntoxr.github.io/ShoppingList-FE/assets/fill/.gitkeep": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
     "https://syntoxr.github.io/ShoppingList-FE/assets/fill/account-book.js": "c6a2adc0b81ab28492ec9eb07dcefb44e1a896b2",
     "https://syntoxr.github.io/ShoppingList-FE/assets/fill/account-book.svg": "3c24bb718d26ae9ab6faf5f846e5c556eadcd5b9",
     "https://syntoxr.github.io/ShoppingList-FE/assets/fill/alert.js": "198c5c59155e52985f6ff9114e8e02b5bf01c00c",
@@ -2263,7 +2258,6 @@
     "https://syntoxr.github.io/ShoppingList-FE/assets/icons/icon-512x512.png": "9b24244c0dacb61dee630528139c288ba1b7427f",
     "https://syntoxr.github.io/ShoppingList-FE/assets/icons/icon-72x72.png": "a7f147e869e688bea1c6b9a256625933a14cd7f1",
     "https://syntoxr.github.io/ShoppingList-FE/assets/icons/icon-96x96.png": "c2fa1f54d98f52687e5fa21d6c1b74353eef100e",
-    "https://syntoxr.github.io/ShoppingList-FE/assets/outline/.gitkeep": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
     "https://syntoxr.github.io/ShoppingList-FE/assets/outline/account-book.js": "f6e496aa659fde136105e24d498b378a3965c8c7",
     "https://syntoxr.github.io/ShoppingList-FE/assets/outline/account-book.svg": "f14702eb21d5a1db9bf67a62ea4c9600fd44b64b",
     "https://syntoxr.github.io/ShoppingList-FE/assets/outline/aim.js": "5f775813540d97ca24eaebc21899f494e96934d4",
@@ -3158,7 +3152,6 @@
     "https://syntoxr.github.io/ShoppingList-FE/assets/outline/zoom-in.svg": "d9f4e5a91d04a1bd7966ca88bd0195c53e01dd68",
     "https://syntoxr.github.io/ShoppingList-FE/assets/outline/zoom-out.js": "926711787cbafafe7ef8c109a4765d2fa4ccc2bb",
     "https://syntoxr.github.io/ShoppingList-FE/assets/outline/zoom-out.svg": "de6dad5fe336da98b1ae8e4381e714d785a01c3e",
-    "https://syntoxr.github.io/ShoppingList-FE/assets/twotone/.gitkeep": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
     "https://syntoxr.github.io/ShoppingList-FE/assets/twotone/account-book.js": "8b871f42253fa319c26bf70d77eb629ba81d9db1",
     "https://syntoxr.github.io/ShoppingList-FE/assets/twotone/account-book.svg": "203d8366f9537efc7a19957e53168908467eb16e",
     "https://syntoxr.github.io/ShoppingList-FE/assets/twotone/alert.js": "34323e7a3440cf5d6ef21c5ecfc72324e863717c",
@@ -3460,12 +3453,11 @@
     "https://syntoxr.github.io/ShoppingList-FE/assets/twotone/warning.js": "fb2d7ea232f3a99bf8f080dbc94c65699232ac01",
     "https://syntoxr.github.io/ShoppingList-FE/assets/twotone/warning.svg": "8c7a2d3e765a2e7dd58ac674870c6655cecb0068",
     "https://syntoxr.github.io/ShoppingList-FE/favicon.ico": "22f6a4a3bcaafafb0254e0f2fa4ceb89e505e8b2",
-    "https://syntoxr.github.io/ShoppingList-FE/index.html": "b2b726a69a6d9ec2c0f7ff1288db9d34f4b36bf7",
-    "https://syntoxr.github.io/ShoppingList-FE/main.39c8713a1949366d.js": "6118ee1e865ab7d25875ff2fce0f804a8cf9e1af",
+    "https://syntoxr.github.io/ShoppingList-FE/index.html": "b39b23bfba1502e04d7655e381451c4b0091a90b",
+    "https://syntoxr.github.io/ShoppingList-FE/main-LX6Z2WBM.js": "2a96685a1f27b6e3785e987abc7eecb6d111ee0a",
     "https://syntoxr.github.io/ShoppingList-FE/manifest.webmanifest": "d80ad15ff286c5a4f33c6a5924dc598050732b7f",
-    "https://syntoxr.github.io/ShoppingList-FE/polyfills.b85c4d6aa8bf92e6.js": "3686ace840a103a0c99bd91d2e755a4dbe108dfe",
-    "https://syntoxr.github.io/ShoppingList-FE/runtime.0ccc49ab337affba.js": "8bb503e3f54bc3a0c0eded9916e06824b123036f",
-    "https://syntoxr.github.io/ShoppingList-FE/styles.947af52b87df75e6.css": "6b8a96bd49f0e6655fa6a80053ee1097cd34e69f"
+    "https://syntoxr.github.io/ShoppingList-FE/polyfills-JM43HSLT.js": "f1e15577b5c741dafd5c515fbd27b9795aaa2a17",
+    "https://syntoxr.github.io/ShoppingList-FE/styles-B3MPDC2C.css": "ee8c463ffc52048e8202cd5223fce0cdc6c6c7d9"
   },
   "navigationUrls": [
     {
