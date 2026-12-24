@@ -29,7 +29,7 @@ FROM nginx:stable-alpine
 COPY ./nginx/default.conf.template /etc/nginx/templates/default.conf.template
 
 # Copy the build output to replace the default nginx contents.
-COPY --from=build /usr/local/app/dist/shoppinglist /usr/share/nginx/html
+COPY --from=build /usr/local/app/dist/shoppinglist/browser/ /usr/share/nginx/html/
 
 # documentation
 #EXPOSE 80
