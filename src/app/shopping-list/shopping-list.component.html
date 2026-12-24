@@ -15,11 +15,17 @@
       <ng-container *ngIf="shoppingItems$ | async as shoppingItems">
         <nz-list *ngIf="shoppingItems.length > 0">
           <nz-list-item class="list-item" *ngFor="let item of shoppingItems; let i = index">
-            <nz-button-group style="width: 100%;">
-              <button nz-button class="btn-left" (click)="onEditItem(item)">{{ item.name }} <nz-badge nzStandalone
-                  [nzStyle]="{ backgroundColor: '#001529' }" class="amount-badge" [nzCount]="item.amount"></nz-badge></button>
-              <button nz-button class="btn-right" nzType="primary" (click)="onCheckItem(item)"><i nz-icon nzType="check"
-                  nzTheme="outline"></i></button>
+            <nz-button-group class="item-btn-group">
+              <button nz-button class="btn-left" (click)="onEditItem(item)">
+                <nz-badge nzStandalone [nzStyle]="{ backgroundColor: '#001529' }" class="amount-badge"
+                  [nzCount]="item.amount"></nz-badge>
+                <span style="margin-left: 10px;"> {{ item.name }} </span>
+
+
+              </button>
+              <button nz-button nzType="primary" class="btn-right" (click)="onCheckItem(item)">
+                <i nz-icon nzType="check" nzTheme="outline"></i>
+              </button>
             </nz-button-group>
           </nz-list-item>
         </nz-list>
@@ -32,5 +38,3 @@
     </ng-container>
   </div>
 </nz-row>
-
-

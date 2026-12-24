@@ -1,5 +1,3 @@
-@import '../../styles.less';
-
 .list-item {
   padding: 2px;
   border: 0;
@@ -9,13 +7,22 @@ nz-divider {
   margin: 18px;
 }
 
+.item-btn-group {
+  display: flex;
+  width: 100%;
+}
+
 .btn-left {
+  flex: 1 1 auto;
+  min-width: 0; // prevents long item names from pushing .btn-right off/down
   text-align: left;
-  width: 80%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  padding-left: 5px;
 }
 
 .btn-right {
-  width: 20%;
+  flex: 0 0 56px; // or width: 20% with box-sizing: border-box
 }
 
 .amount-badge {
