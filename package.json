@@ -36,7 +36,7 @@
     "zone.js": "~0.16.3"
   },
   "devDependencies": {
-    "@angular-devkit/build-angular": "~22.3.0",
+    "@angular/build": "~22.3.0",
     "@angular/cli": "~22.3.0",
     "@angular/compiler-cli": "~22.3.2",
     "@jsverse/transloco-keys-manager": "^8.1.1",
@@ -49,6 +49,7 @@
     "karma-coverage": "~2.2.1",
     "karma-jasmine": "~5.1.0",
     "karma-jasmine-html-reporter": "~2.3.0",
+    "less": "^4.2.0",
     "ngx-build-plus": "^20.0.0",
     "typescript": "~6.0.3"
   }
